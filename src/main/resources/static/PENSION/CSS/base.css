@@ -1,0 +1,220 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: url("new images/images.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding-left: 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+form {
+    background-color: #f1f1f1;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    box-sizing: content-box;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+input[type=text], input[type=password] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    background-color: #f1f1f1;
+}
+
+input[type=text]:focus, input[type=password]:focus {
+    background-color: #e0e0e0;
+    outline: none;
+}
+
+button {
+    background-color: #04AA6D;
+    color: white;
+    padding: 14px 20px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #039e62;
+    transform: scale(1.03);
+}
+
+.cancelbtn {
+    width: 100%;
+    background-color: #f44336;
+    color: white;
+    padding: 14px 20px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.cancelbtn:hover {
+    background-color: #d32f2f;
+    transform: scale(1.02);
+}
+
+.imgcontainer {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+img.avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.container {
+    padding: 0;
+}
+
+.bottom-actions {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.psw a {
+    color: #245fde;
+    text-decoration: none;
+}
+
+.psw a:hover {
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 480px) {
+    form {
+        padding: 20px;
+    }
+}
+
+
+
+
+body, .body2 {
+    font-family: Arial, Helvetica, sans-serif;
+    background: url("new images/images.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: auto;
+}
+
+.form {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    padding: 40px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+    text-align: center;
+    margin: 0 0 10px 0;
+}
+
+p {
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+input[type=text],
+input[type=password],
+input[type=date],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+textarea {
+    resize: none;
+}
+
+input:focus,
+textarea:focus {
+    background-color: #f1f1f1;
+    outline: none;
+}
+
+label {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+button {
+    color: white;
+    padding: 12px;
+    margin-top: 12px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    font-size: 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.signupbtn {
+    background-color: #04AA6D;
+}
+
+.signupbtn:hover {
+    background-color: #039e62;
+}
+
+.cancelbtn {
+    background-color: #f44336;
+    margin-top: 8px;
+}
+
+.cancelbtn:hover {
+    background-color: #d32f2f;
+}
+
+.button-group {
+    display: flex;
+    flex-direction: column;
+}
+
+@media screen and (max-height: 600px) {
+    body, .body2 {
+        align-items: flex-start;
+        padding-top: 10px;
+    }
+}
